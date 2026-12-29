@@ -29,25 +29,53 @@
   <link rel="stylesheet" href="../../assets/css/style.min.css" />
   <script type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "description": "The dd-grid component provides a responsive 24-column grid system based on flexbox, enabling flexible layouts for rows and columns with utilities for...",
-  "image": "https://framework.ldnddev.com/assets/images/og-default.png",
-  "name": "Grid | ldnddev Framework",
-  "url": "https://framework.ldnddev.com/layouts/grid/"
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "description": "The dd-grid component provides a responsive 24-column grid system based on flexbox, enabling flexible layouts for rows and columns with utilities for...",
+      "image": "https://framework.ldnddev.com/assets/images/og-default.png",
+      "name": "Grid | ldnddev Framework",
+      "url": "https://framework.ldnddev.com/layouts/grid/"
+    },
+    {
+      "@id": "https://framework.ldnddev.com/layouts/grid/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://framework.ldnddev.com/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://framework.ldnddev.com/layouts/",
+          "name": "Layouts",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://framework.ldnddev.com/layouts/grid/",
+          "name": "Grid",
+          "position": 3
+        }
+      ]
+    }
+  ]
 }</script>
 </head>
 
   <body class="page page-layouts-grid">
     <a class="dd-skip-link" href="#main-content">Skip to main content</a>
     <div name="page_top" id="page_top"></div>
-      <header class="dd-header">
+      <header class="dd-header" data-siteforge="header.root">
 
   <div class="dd-header__top">
-    <section class="dd-section -full-contained" id="header-section-1" aria-label="Content section">
+    <section class="dd-section -full-contained" id="header-section-1" aria-label="Content section" data-siteforge="header.section.0">
   <div class="dd-section__content">
     
     <div class="dd-section__items dd-g">
-      <div class="dd-section__item dd-u-8-24 dd-u-sm-8-24 dd-u-md-4-24 dd-u-lg-4-24 -y-center dd-header__logo l-box" id="header-section-1-column-1"><div class="dd-image">
+      <div class="dd-section__item dd-u-8-24 dd-u-sm-8-24 dd-u-md-4-24 dd-u-lg-4-24 -y-center dd-header__logo l-box" id="header-section-1-column-1" data-siteforge="header.column.0.0"><div class="dd-image" data-siteforge="header.component.0.0.0">
   <a href="/" target="_self" title="ldnddev, LLC">
     <picture>
       <source srcset="https://res.cloudinary.com/eojrsoca/image/upload/v1790540410/logo-full-white-text.svg" media="(prefers-color-scheme: dark)">
@@ -58,7 +86,7 @@
 
 </div>
 
-<div class="dd-section__item dd-u-6-24 dd-u-sm-6-24 dd-u-md-16-24 dd-u-lg-18-24 -y-center l-box" id="header-section-1-column-2"><div class="dd-navigation navigation -main-menu -y-center">
+<div class="dd-section__item dd-u-6-24 dd-u-sm-6-24 dd-u-md-16-24 dd-u-lg-18-24 -y-center l-box" id="header-section-1-column-2" data-siteforge="header.column.0.1"><div class="dd-navigation navigation -main-menu -y-center" data-siteforge="header.component.0.1.0">
   <nav itemscope itemtype="https://schema.org/SiteNavigationElement" aria-label="header navigation">
     <button class="dd-menu__close" type="button">
       <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" class="dd-menu__toggle-close">
@@ -72,7 +100,7 @@
               <a href="/" target="_self" class="">Home</a>
             </li>
             <li class="menu-item -has-children">
-              <a href="/components" target="_self" class="">Components</a>
+              <a href="/components/" target="_self" class="">Components</a>
               <ul class="sub-menu">
             <li class="menu-item">
               <a href="/components/accordion/" target="_self" class="">Accordion</a>
@@ -140,7 +168,7 @@
               </ul>
             </li>
             <li class="menu-item -has-children">
-              <a href="/layouts" target="_self" class="">layouts</a>
+              <a href="/layouts/" target="_self" class="">layouts</a>
               <ul class="sub-menu">
             <li class="menu-item">
               <a href="/layouts/footer-large/" target="_self" class="">Footer Large</a>
@@ -163,7 +191,7 @@
               </ul>
             </li>
             <li class="menu-item -has-children">
-              <a href="/elements" target="_self" class="">Elements</a>
+              <a href="/elements/" target="_self" class="">Elements</a>
               <ul class="sub-menu">
             <li class="menu-item">
               <a href="/elements/buttons/" target="_self" class="">Buttons</a>
@@ -182,7 +210,7 @@
 
 </div>
 
-<div class="dd-section__item dd-u-10-24 dd-u-sm-10-24 dd-u-md-4-24 dd-u-lg-2-24 dd-header__icons -y-center l-box" id="header-section-1-column-3"><div class="dd-header__menu-icon -y-center -x-center" data-sal="fade">
+<div class="dd-section__item dd-u-10-24 dd-u-sm-10-24 dd-u-md-4-24 dd-u-lg-2-24 dd-header__icons -y-center l-box" id="header-section-1-column-3" data-siteforge="header.column.0.2"><div class="dd-header__menu-icon -y-center -x-center" data-sal="fade" data-siteforge="header.component.0.2.0">
   <button class="dd-menu__toggle" data-nav-initialized="true" type="button">
     <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" class="dd-menu__toggle-open">
       <path d="M0 0h24v24H0z" fill="none"></path>
@@ -232,16 +260,16 @@
 </header>
 
       <main id="main-content" tabindex="-1">
-        <section class="dd-section -full-lg" id="page-layouts-grid-section-1" aria-label="Content section">
+        <section class="dd-section -full-lg" id="page-layouts-grid-section-1" aria-label="Content section" data-siteforge="section.0">
   <div class="dd-section__content">
     
     <div class="dd-section__items dd-g">
-      <div class="dd-section__item dd-u-1-1 l-box" id="page-layouts-grid-section-1-column-1"><div class="dd-rich_text">
+      <div class="dd-section__item dd-u-1-1 l-box" id="page-layouts-grid-section-1-column-1" data-siteforge="column.0.0"><div class="dd-rich_text" data-siteforge="component.0.0.0">
   <div class="dd-rich_text__copy"><h1>Grid</h1>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.1">
   <div class="dd-rich_text__copy"><h2>Overview</h2>
 <p>The dd-grid component provides a responsive 24-column grid system based on flexbox, enabling flexible layouts for rows and columns with utilities for alignment, spacing, and responsive breakpoints. It's the foundational layout tool for arranging content blocks, supporting full-width, contained, and nested grids.</p>
 <p>This component is essential for all pages, used in sections, cards, tabs, and more. In WordPress, integrate it via ACF layouts or groups to define grid structures dynamically. In Drupal, use it within Paragraph templates for entity rendering, with classes applied via field formatters or preprocess functions.</p>
@@ -261,12 +289,12 @@
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.2">
   <div class="dd-rich_text__copy"><h3>Preview</h3>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.3">
   <div class="dd-rich_text__copy"><div class="dd-example">
 <div class="dd-g -debug">
 <div class="dd-u-12-24"><div class="l-box">Left</div></div>
@@ -275,12 +303,12 @@
 </div></div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.4">
   <div class="dd-rich_text__copy"><h3>Code</h3>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.5">
   <div class="dd-rich_text__copy"><pre><code class="language-html">&lt;div class="dd-g"&gt;
   &lt;div class="dd-u-12-24"&gt;&lt;div class="l-box"&gt;Left&lt;/div&gt;&lt;/div&gt;
   &lt;div class="dd-u-12-24"&gt;&lt;div class="l-box"&gt;Right&lt;/div&gt;&lt;/div&gt;
@@ -289,22 +317,22 @@
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.6">
   <div class="dd-rich_text__copy"><hr />
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.7">
   <div class="dd-rich_text__copy"><h3>Example B: Three columns that are both 33.333% in width.</h3>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.8">
   <div class="dd-rich_text__copy"><h3>Preview</h3>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.9">
   <div class="dd-rich_text__copy"><div class="dd-example">
 <div class="dd-g -debug">
 <div class="dd-u-8-24">Left</div>
@@ -314,12 +342,12 @@
 </div></div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.10">
   <div class="dd-rich_text__copy"><h3>Code</h3>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.11">
   <div class="dd-rich_text__copy"><pre><code class="language-html">&lt;div class="dd-g"&gt;
   &lt;div class="dd-u-8-24"&gt;Left&lt;/div&gt;
   &lt;div class="dd-u-8-24"&gt;Center&lt;/div&gt;
@@ -329,22 +357,22 @@
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.12">
   <div class="dd-rich_text__copy"><hr />
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.13">
   <div class="dd-rich_text__copy"><h3>Responsive Units - 4 columns on large and up screens</h3>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.14">
   <div class="dd-rich_text__copy"><h3>Preview</h3>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.15">
   <div class="dd-rich_text__copy"><div class="dd-example">
 <div class="dd-g -debug">
 <div class="dd-u-1-1 dd-u-lg-6-24"><div class="l-box">left</div></div>
@@ -355,12 +383,12 @@
 </div></div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.16">
   <div class="dd-rich_text__copy"><h3>Code</h3>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.17">
   <div class="dd-rich_text__copy"><pre><code class="language-html">&lt;div class="dd-g"&gt;
   &lt;div class="dd-u-1-1 dd-u-lg-6-24"&gt;&lt;div class="l-box"&gt;left&lt;/div&gt;&lt;/div&gt;
   &lt;div class="dd-u-1-1 dd-u-lg-6-24"&gt;&lt;div class="l-box"&gt;left-center&lt;/div&gt;&lt;/div&gt;
@@ -371,12 +399,12 @@
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.18">
   <div class="dd-rich_text__copy"><h3>Preview: every column width</h3>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.19">
   <div class="dd-rich_text__copy"><div class="dd-example">
 <div class="dd-section">
 <div class="dd-section__content">
@@ -440,13 +468,13 @@
   <button class="accept dd-button -primary" onclick="handleCookieConsent('accept')">Accept</button>
   <button class="decline dd-button -secondary" onclick="handleCookieConsent('decline')">Decline</button>
 </div>
-<footer class="dd-footer">
+<footer class="dd-footer" data-siteforge="footer.root">
   <div class="dd-footer__content">
-<section class="dd-section -full-contained" id="footer-section-1" aria-label="Content section">
+<section class="dd-section -full-contained" id="footer-section-1" aria-label="Content section" data-siteforge="footer.section.0">
   <div class="dd-section__content">
     
     <div class="dd-section__items dd-g">
-      <div class="dd-section__item dd-u-1-1 l-box" id="footer-section-1-column-1"></div>
+      <div class="dd-section__item dd-u-1-1 l-box" id="footer-section-1-column-1" data-siteforge="footer.column.0.0"></div>
 
 
     </div>

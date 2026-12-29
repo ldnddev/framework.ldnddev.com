@@ -29,25 +29,53 @@
   <link rel="stylesheet" href="../../assets/css/style.min.css" />
   <script type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "description": "The dd-blockquote component provides a styled blockquote for testimonials, quotes, or highlighted statements.",
-  "image": "https://framework.ldnddev.com/assets/images/og-default.png",
-  "name": "Blockquote Component Breakdown | ldnddev Framework",
-  "url": "https://framework.ldnddev.com/components/blockquote/"
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "description": "The dd-blockquote component provides a styled blockquote for testimonials, quotes, or highlighted statements.",
+      "image": "https://framework.ldnddev.com/assets/images/og-default.png",
+      "name": "Blockquote Component Breakdown | ldnddev Framework",
+      "url": "https://framework.ldnddev.com/components/blockquote/"
+    },
+    {
+      "@id": "https://framework.ldnddev.com/components/blockquote/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://framework.ldnddev.com/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://framework.ldnddev.com/components/",
+          "name": "Components",
+          "position": 2
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://framework.ldnddev.com/components/blockquote/",
+          "name": "Blockquote Component Breakdown",
+          "position": 3
+        }
+      ]
+    }
+  ]
 }</script>
 </head>
 
   <body class="page page-components-blockquote">
     <a class="dd-skip-link" href="#main-content">Skip to main content</a>
     <div name="page_top" id="page_top"></div>
-      <header class="dd-header">
+      <header class="dd-header" data-siteforge="header.root">
 
   <div class="dd-header__top">
-    <section class="dd-section -full-contained" id="header-section-1" aria-label="Content section">
+    <section class="dd-section -full-contained" id="header-section-1" aria-label="Content section" data-siteforge="header.section.0">
   <div class="dd-section__content">
     
     <div class="dd-section__items dd-g">
-      <div class="dd-section__item dd-u-8-24 dd-u-sm-8-24 dd-u-md-4-24 dd-u-lg-4-24 -y-center dd-header__logo l-box" id="header-section-1-column-1"><div class="dd-image">
+      <div class="dd-section__item dd-u-8-24 dd-u-sm-8-24 dd-u-md-4-24 dd-u-lg-4-24 -y-center dd-header__logo l-box" id="header-section-1-column-1" data-siteforge="header.column.0.0"><div class="dd-image" data-siteforge="header.component.0.0.0">
   <a href="/" target="_self" title="ldnddev, LLC">
     <picture>
       <source srcset="https://res.cloudinary.com/eojrsoca/image/upload/v1790540410/logo-full-white-text.svg" media="(prefers-color-scheme: dark)">
@@ -58,7 +86,7 @@
 
 </div>
 
-<div class="dd-section__item dd-u-6-24 dd-u-sm-6-24 dd-u-md-16-24 dd-u-lg-18-24 -y-center l-box" id="header-section-1-column-2"><div class="dd-navigation navigation -main-menu -y-center">
+<div class="dd-section__item dd-u-6-24 dd-u-sm-6-24 dd-u-md-16-24 dd-u-lg-18-24 -y-center l-box" id="header-section-1-column-2" data-siteforge="header.column.0.1"><div class="dd-navigation navigation -main-menu -y-center" data-siteforge="header.component.0.1.0">
   <nav itemscope itemtype="https://schema.org/SiteNavigationElement" aria-label="header navigation">
     <button class="dd-menu__close" type="button">
       <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" class="dd-menu__toggle-close">
@@ -72,7 +100,7 @@
               <a href="/" target="_self" class="">Home</a>
             </li>
             <li class="menu-item -has-children">
-              <a href="/components" target="_self" class="">Components</a>
+              <a href="/components/" target="_self" class="">Components</a>
               <ul class="sub-menu">
             <li class="menu-item">
               <a href="/components/accordion/" target="_self" class="">Accordion</a>
@@ -140,7 +168,7 @@
               </ul>
             </li>
             <li class="menu-item -has-children">
-              <a href="/layouts" target="_self" class="">layouts</a>
+              <a href="/layouts/" target="_self" class="">layouts</a>
               <ul class="sub-menu">
             <li class="menu-item">
               <a href="/layouts/footer-large/" target="_self" class="">Footer Large</a>
@@ -163,7 +191,7 @@
               </ul>
             </li>
             <li class="menu-item -has-children">
-              <a href="/elements" target="_self" class="">Elements</a>
+              <a href="/elements/" target="_self" class="">Elements</a>
               <ul class="sub-menu">
             <li class="menu-item">
               <a href="/elements/buttons/" target="_self" class="">Buttons</a>
@@ -182,7 +210,7 @@
 
 </div>
 
-<div class="dd-section__item dd-u-10-24 dd-u-sm-10-24 dd-u-md-4-24 dd-u-lg-2-24 dd-header__icons -y-center l-box" id="header-section-1-column-3"><div class="dd-header__menu-icon -y-center -x-center" data-sal="fade">
+<div class="dd-section__item dd-u-10-24 dd-u-sm-10-24 dd-u-md-4-24 dd-u-lg-2-24 dd-header__icons -y-center l-box" id="header-section-1-column-3" data-siteforge="header.column.0.2"><div class="dd-header__menu-icon -y-center -x-center" data-sal="fade" data-siteforge="header.component.0.2.0">
   <button class="dd-menu__toggle" data-nav-initialized="true" type="button">
     <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" class="dd-menu__toggle-open">
       <path d="M0 0h24v24H0z" fill="none"></path>
@@ -232,16 +260,16 @@
 </header>
 
       <main id="main-content" tabindex="-1">
-        <section class="dd-section -full-lg" id="page-components-blockquote-section-1" aria-label="Content section">
+        <section class="dd-section -full-lg" id="page-components-blockquote-section-1" aria-label="Content section" data-siteforge="section.0">
   <div class="dd-section__content">
     
     <div class="dd-section__items dd-g">
-      <div class="dd-section__item dd-u-1-1 l-box" id="page-components-blockquote-section-1-column-1"><div class="dd-rich_text">
+      <div class="dd-section__item dd-u-1-1 l-box" id="page-components-blockquote-section-1-column-1" data-siteforge="column.0.0"><div class="dd-rich_text" data-siteforge="component.0.0.0">
   <div class="dd-rich_text__copy"><h1>Blockquote Component Breakdown</h1>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.1">
   <div class="dd-rich_text__copy"><h2>Overview</h2>
 <p>The dd-blockquote component provides a styled blockquote for
 testimonials, quotes, or highlighted statements. It includes optional
@@ -259,12 +287,12 @@ comment. Add schema script for structured data.</p>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.2">
   <div class="dd-rich_text__copy"><h3>Preview</h3>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.3">
   <div class="dd-rich_text__copy"><div class="dd-example">
 <blockquote class="dd-blockquote">
   <div class="dd-blockquote__content dd-g" data-sal="fade">
@@ -297,12 +325,12 @@ comment. Add schema script for structured data.</p>
 </div></div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.4">
   <div class="dd-rich_text__copy"><h3>Code</h3>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.5">
   <div class="dd-rich_text__copy"><pre><code class="language-html">&lt;blockquote class="dd-blockquote"&gt;
   &lt;div class="dd-blockquote__content dd-g" data-sal="fade"&gt;
     &lt;div class="dd-blockquote__icon"&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true" focusable="false"&gt;&lt;path d="M0 0h24v24H0z" fill="none"&gt;&lt;/path&gt;&lt;path fill="currentColor" d="M21 3C21.5523 3 22 3.44772 22 4V18C22 18.5523 21.5523 19 21 19H6.455L2 22.5V4C2 3.44772 2.44772 3 3 3H21ZM20 5H4V18.385L5.76333 17H20V5ZM10.5153 7.4116L10.9616 8.1004C9.29402 9.0027 9.32317 10.4519 9.32317 10.7645C9.47827 10.7431 9.64107 10.7403 9.80236 10.7553C10.7045 10.8389 11.4156 11.5795 11.4156 12.5C11.4156 13.4665 10.6321 14.25 9.66558 14.25C9.12905 14.25 8.61598 14.0048 8.29171 13.6605C7.77658 13.1137 7.5 12.5 7.5 11.5052C7.5 9.75543 8.72825 8.18684 10.5153 7.4116ZM15.5153 7.4116L15.9616 8.1004C14.294 9.0027 14.3232 10.4519 14.3232 10.7645C14.4783 10.7431 14.6411 10.7403 14.8024 10.7553C15.7045 10.8389 16.4156 11.5795 16.4156 12.5C16.4156 13.4665 15.6321 14.25 14.6656 14.25C14.1291 14.25 13.616 14.0048 13.2917 13.6605C12.7766 13.1137 12.5 12.5 12.5 11.5052C12.5 9.75543 13.7283 8.18684 15.5153 7.4116Z"&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/div&gt;
@@ -335,7 +363,7 @@ comment. Add schema script for structured data.</p>
 </div>
 </div>
 
-<div class="dd-rich_text">
+<div class="dd-rich_text" data-siteforge="component.0.0.6">
   <div class="dd-rich_text__copy"><p>Repeat for multiple quotes in a loop, using grid for layout.</p>
 <h2>CSS Modifiers (from _dd_blockquote.scss)</h2>
 <p>The SCSS file defines base styles for the blockquote, including
@@ -389,13 +417,13 @@ validate image uploads for accessibility.</p>
   <button class="accept dd-button -primary" onclick="handleCookieConsent('accept')">Accept</button>
   <button class="decline dd-button -secondary" onclick="handleCookieConsent('decline')">Decline</button>
 </div>
-<footer class="dd-footer">
+<footer class="dd-footer" data-siteforge="footer.root">
   <div class="dd-footer__content">
-<section class="dd-section -full-contained" id="footer-section-1" aria-label="Content section">
+<section class="dd-section -full-contained" id="footer-section-1" aria-label="Content section" data-siteforge="footer.section.0">
   <div class="dd-section__content">
     
     <div class="dd-section__items dd-g">
-      <div class="dd-section__item dd-u-1-1 l-box" id="footer-section-1-column-1"></div>
+      <div class="dd-section__item dd-u-1-1 l-box" id="footer-section-1-column-1" data-siteforge="footer.column.0.0"></div>
 
 
     </div>
